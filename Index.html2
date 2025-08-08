@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duh Tutor Plug</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+    }
+    section {
+      max-width: 800px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h2 {
+      color: #4CAF50;
+      border-bottom: 2px solid #4CAF50;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      padding: 5px 0;
+    }
+    .contact {
+      background-color: #f0f0f0;
+      padding: 20px;
+      text-align: center;
+    }
+    .contact a {
+      display: inline-block;
+      background-color: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    .contact a:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Duh Tutor Plug</h1>
+    <p>Helping students reach their highest potential</p>
+  </header>
+
+  <section>
+    <h2>Subjects Offered</h2>
+    <ul>
+      <li>Math</li>
+      <li>Economics</li>
+      <li>Chemistry</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <p>[You can add your bio or teaching philosophy here later]</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>[Add email / phone here]</p>
+    <a href="mailto:your@email.com">Email Me</a>
+  </section>
+</body>
+</html>
